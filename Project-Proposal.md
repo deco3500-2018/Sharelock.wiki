@@ -1,4 +1,4 @@
-# Project Proposal
+# Sharelock Project Proposal
 
 ## Introduction:
 

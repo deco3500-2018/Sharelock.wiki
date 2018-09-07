@@ -104,4 +104,12 @@ Our design will be human-centered, and we want users to respond positively and p
 
 The project provides a new format of platform for sharing technology to achieve the goals  of sharing efficiently. The project is reliable for users who real need to learn a new skill and the our team provides a platform for people to share skills and communication. This will be perfectly integrated into the user's daily life.
 
-### 7.0 References: 
+## 7.0 References: 
+Gender. Utopian Studies, 22(2), 233–260. https://doi.org/10.5325/utopianstudies.22.2.0233
+
+Smith, T., Bowen, S. J., Nissen, B., Hook, J., Verhoeven, A., Bowers, J., … Olivier, P. (2015). Exploring Gesture Sonification to Support Reflective Craft Practice (pp. 67–76). ACM Press. https://doi.org/10.1145/2702123.2702497
+
+Liddle, J. L. M., Parkinson, L., & Sibbritt, D. W. (2013). Purpose and pleasure in late life: Conceptualising older women’s participation in art and craft activities. Journal of Aging Studies, 27(4), 330–338. https://doi.org/10.1016/j.jaging.2013.08.002
+
+
+

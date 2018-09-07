@@ -102,3 +102,5 @@ Our design will be human-centered, and we want users to respond positively and p
 ### 6.5 Effectiveness:
 
 The project provides a new format of platform for sharing technology to achieve the goals  of sharing efficiently. The project is reliable for users who real need to learn a new skill and the our team provides a platform for people to share skills and communication. This will be perfectly integrated into the user's daily life.
+
+### 7.0 References: 

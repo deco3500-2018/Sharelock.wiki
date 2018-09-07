@@ -42,7 +42,16 @@ The application will location MakerSpaces, shared workshops, and hardware wareho
 ## 4.0 Plan of Work:
 
 
-## 5.0 Team:
+## 5.0 Team:   
+
+Ali Shahzaib Ali - Currently enrolled in Master of interaction program, he has industrial experience in design, and has a keen eyes on how to make good designs that is interactive and engaging. He is interested to learn some programming skills from his fellow members. He can help other that wishes to learn designing in terms of UI. He has some experience in UX and research from last semester and fairly good with user testing and evaluation	
+
+Wanning Tian - Studies a Bachelor of Information Technology, has experience in web design and web development by using HTML, CSS and Javascript. She commit to complete the responsibilities and tasks on time as soon as possible and reply to the message within an hour as much as possible. Through this project, she hope that she can learn UX/UI design, frontend design and aesthetics. In addition, she also hope to improve my backend coding and graphic design.
+
+Peiquan Li – Studies Master of Engineering (Software Engineering), has experience in Android programming and backend database using Java and PHP, also with some basic skills in using Adobe Photoshop. For this course, I am interested in learning UI/UX, prototype and graphic design knowledge. But more importantly is to come up with thoughts like a designer.
+
+Huanmin Fu - As a master student of Interaction design, he has talent in UX and good sense in design iterations. He also has work experience in graphic design so that he is familiar with Adobe graphic softwares. He wants to learn web developing and Java.
+
 
 ## 6.0 SCORE Analysis:   
 

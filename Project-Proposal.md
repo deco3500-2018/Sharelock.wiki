@@ -2,8 +2,7 @@
 
 ## 1.0 Introduction:   
 
-For our project, we choose to delve into the topic of skill-sharing. Our purpose is to deal with how social media and web/mobile technology can be used to help people share their knowledge. Before our team finds out a solution, we look into current skill-sharing websites and platform. Most of them are online courses, the content is delivered in the form of video streaming mode. In this way, we think, is deficient in interaction and communication. Basically, users just watch some videos, if they have any questions, they can only comment below the videos. Luckily, they will get answers from tutors or other users in the communities, but most of the time their comments are ignored. This is not a helpful way for their willing to learn skills from others. After brainstorming and researching, we drew a lot of inspiration and backed it up with several research methods. To build a good skill-sharing environment, the more effective way will be people coming together to have a face to face sharing communication. This will better-connected people comparing to online communities, and learners can get instant support from their tutors. In order to narrow down our target audience, we decided to focus on professional skills-sharing rather than basic skills because this will be easier to evaluate our users’ skill level, and the offline meeting place will be located inside Brisbane. We are developing a community based on mobile/web application that will work as a social platform to motivate people to share their skills and knowledge.
-
+For our project, we choose to delve into the topic of skill-sharing. Our purpose is to deal with how social media and web/mobile technology can be used to help people share their knowledge. Before our team finds out a solution, we look into current skill-sharing websites and platform. Most of them are online courses, the content is delivered in the form of video streaming mode. In this way, we think, is deficient in interaction and communication. Basically, users just watch some videos, if they have any questions, they can only comment below the videos. Luckily, they will get answers from tutors or other users in the communities, but most of the time their comments are ignored. This is not a helpful way for their willing to learn skills from others. After brainstorming and researching, we drew a lot of inspiration and backed it up with several research methods. To build a good skill-sharing environment, the more effective way will be people coming together to have a face to face sharing communication. This will better-connected people comparing to online communities, and learners can get instant support from their tutors. In order to narrow down our target audience, we decided to focus on craft skills-sharing rather than basic skills because this will be easier to evaluate our users’ skill level, and the offline meeting place will be located inside Brisbane. We are developing a community based on mobile/web application that will work as a social platform to motivate people to share their skills and knowledge.
 
 ## 2.0 Domain/Problem Space:   
 
@@ -40,7 +39,21 @@ The application will location MakerSpaces, shared workshops, and hardware wareho
 
 
 ## 4.0 Plan of Work:
+Before designing the product, we need to research the constraints of our design and its potential implication on users and the industry. An array of research tasks will help to gain insight into what we aim to achieve with this app and will help us to refine our idea. Good research will lead to good and useful ideas catering to our target user's needs.
+As our concept has been changed and the final idea is not fixed well, we will spend very much in this part to work out a good way to go. 
 
+###Industry Research and Interviews
+In this phase, we will look into the industry, find some existing solutions and get some insight. We will critique the existing solutions, find their advantages and disadvantages. This research will be useful to find the market niche and come up with better ideas.
+More importantly, we will go to the Edge MakerSpace and talk with the people there to see how is the project working and what is the user requirement, how they share their skills with each other.  The similar things might be done to Bunning and ShareShed depending on our decisions. Then we can figure out the best context for the product. We will do interview both to those organisation and skills providers and skills learner. In this part we are going to settle the perfect context for sharing handcraft skill.
+
+###User Research
+Users will be one of the most important parts of our project, so this part of the research phase is vital as it begins to investigate the methods that our user demographics will apply to our application. It is essential for us to look at our target users’ behaviors and needs in this stage. This targets the right group of users who want to learn handcraft face-to-face. For safety reason we only include people above eighteen years old.
+
+###Surveys
+Surveys will be helpful to understanding what our target users will need and expect. Surveys can be both online and physical and can be targeted towards the users that will be the end users of the application. These surveys will also help us define what kind of service we will deliver to our end users. Surveys will also help us understand what users want and don't want within the application. Also, the key thing we have to check is whether our system attracts user to share their things to other people. We need to see if the context is normal and related to them and if the usability of the product is good.
+
+###4.2 Prototype Phase
+The prototype phase consist of making prototypes. Starting from the low fidelity prototype that can be  a paper prototype  that will focus on how user finish a specific task assigned, and identifying problems in interactions through observations. The medium- fidelity would be based on the first testing of paper prototype evaluation outcomes and feedbacks from the users, it would be in a digital form with some working functions reflecting which task we want users to test. The purpose of medium fidelity prototype is to identify how the user behave toward our design its aesthetics. How the user is navigation to finish the task. If the user have any difficulties in navigating to finish as certain task, we can identify that through recording screens and observation we can find where the user was confused and what was the problem. In this prototype both the design and programming skills will be utilized in order create an interactive mobile application.     
 
 ## 5.0 Team:   
 
@@ -80,5 +93,4 @@ Our design will be human-centered, and we want users to respond positively and p
 ### 6.5 Effectiveness:
 
 The project provides a new format of platform for sharing technology to achieve the goals  of sharing efficiently. The project is reliable for users who real need to learn a new skill and the our team provides a platform for people to share skills and communication. This will be perfectly integrated into the user's daily life.
-
 

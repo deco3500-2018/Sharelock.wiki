@@ -39,6 +39,8 @@ The application will location MakerSpaces, shared workshops, and hardware wareho
 
 
 ## 4.0 Plan of Work:
+
+![]([img]https://i.imgur.com/gEW8tuy.png[/img])
 Before designing the product, we need to research the constraints of our design and its potential implication on users and the industry. An array of research tasks will help to gain insight into what we aim to achieve with this app and will help us to refine our idea. Good research will lead to good and useful ideas catering to our target user's needs.
 As our concept has been changed and the final idea is not fixed well, we will spend very much in this part to work out a good way to go. 
 

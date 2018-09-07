@@ -42,18 +42,25 @@ The application will location MakerSpaces, shared workshops, and hardware wareho
 Before designing the product, we need to research the constraints of our design and its potential implication on users and the industry. An array of research tasks will help to gain insight into what we aim to achieve with this app and will help us to refine our idea. Good research will lead to good and useful ideas catering to our target user's needs.
 As our concept has been changed and the final idea is not fixed well, we will spend very much in this part to work out a good way to go. 
 
-###Industry Research and Interviews
+### Industry Research and Interviews
 In this phase, we will look into the industry, find some existing solutions and get some insight. We will critique the existing solutions, find their advantages and disadvantages. This research will be useful to find the market niche and come up with better ideas.
 More importantly, we will go to the Edge MakerSpace and talk with the people there to see how is the project working and what is the user requirement, how they share their skills with each other.  The similar things might be done to Bunning and ShareShed depending on our decisions. Then we can figure out the best context for the product. We will do interview both to those organisation and skills providers and skills learner. In this part we are going to settle the perfect context for sharing handcraft skill.
 
-###User Research
+### User Research
 Users will be one of the most important parts of our project, so this part of the research phase is vital as it begins to investigate the methods that our user demographics will apply to our application. It is essential for us to look at our target users’ behaviors and needs in this stage. This targets the right group of users who want to learn handcraft face-to-face. For safety reason we only include people above eighteen years old.
 
-###Surveys
+### Surveys
 Surveys will be helpful to understanding what our target users will need and expect. Surveys can be both online and physical and can be targeted towards the users that will be the end users of the application. These surveys will also help us define what kind of service we will deliver to our end users. Surveys will also help us understand what users want and don't want within the application. Also, the key thing we have to check is whether our system attracts user to share their things to other people. We need to see if the context is normal and related to them and if the usability of the product is good.
 
-###4.2 Prototype Phase
+### 4.2 Prototype Phase
 The prototype phase consist of making prototypes. Starting from the low fidelity prototype that can be  a paper prototype  that will focus on how user finish a specific task assigned, and identifying problems in interactions through observations. The medium- fidelity would be based on the first testing of paper prototype evaluation outcomes and feedbacks from the users, it would be in a digital form with some working functions reflecting which task we want users to test. The purpose of medium fidelity prototype is to identify how the user behave toward our design its aesthetics. How the user is navigation to finish the task. If the user have any difficulties in navigating to finish as certain task, we can identify that through recording screens and observation we can find where the user was confused and what was the problem. In this prototype both the design and programming skills will be utilized in order create an interactive mobile application.     
+
+### 4.3 Evaluation Phase
+Here we will do different rounds of evaluation facing the users. These users will be found by friends and on facebook who have the plan to design and learn handcraft. Because our app must attract user to do a specific task, the emotion design is very important which determines if user are happy to go on with that. Elements and page flows should be designed in a attractive way to hook the user. In each evaluation, we will see if our prototype could make them feel like to go and learn or share the handcraft skill. Needless to say,  the basic UI style and usability should be tested and evaluated as well. We can use certain methods of evaluations such as SUS and TAM to identify the usability related problems, interviewing user after testing can also be useful to collect the information about where the user was having difficulty in understanding. After evaluation we can iterate the design and can repeat this cycle until satisfied the users and there are not any major issues left. A heuristic evaluation can also help in identifying these issues major or minor. 
+
+### 4.4 Final Prototype
+The construction phase is our final prototyping phase as we may not releasing a finalized working product (though we will try hard to make an actual product). What we will at lease complete is a high-fidelity prototype which will look and feel exactly the same as if a finished product would with some working mechanism to it. This can be achieved using a combination of software, we will be using Sketch, Marvel and Modao to build prototypes. These links will work as buttons taking us from page to page as if it were a full-fledged program. Although in this phase, we will try our best to make our prototype into real product. In this phase we will also gather feedbacks to improve our prototype or product, this process should be applicable at every phase, because target users’ feedbacks are vital to our project.
+
 
 ## 5.0 Team:   
 
@@ -93,4 +100,3 @@ Our design will be human-centered, and we want users to respond positively and p
 ### 6.5 Effectiveness:
 
 The project provides a new format of platform for sharing technology to achieve the goals  of sharing efficiently. The project is reliable for users who real need to learn a new skill and the our team provides a platform for people to share skills and communication. This will be perfectly integrated into the user's daily life.
-

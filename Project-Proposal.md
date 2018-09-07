@@ -40,6 +40,8 @@ The application will location MakerSpaces, shared workshops, and hardware wareho
 
 ## 4.0 Plan of Work:
 
+Link to plan image:[Imgur](https://i.imgur.com/gEW8tuy.png)
+
 Before designing the product, we need to research the constraints of our design and its potential implication on users and the industry. An array of research tasks will help to gain insight into what we aim to achieve with this app and will help us to refine our idea. Good research will lead to good and useful ideas catering to our target user's needs.
 As our concept has been changed and the final idea is not fixed well, we will spend very much in this part to work out a good way to go. 
 
@@ -114,5 +116,4 @@ Liddle, J. L. M., Parkinson, L., & Sibbritt, D. W. (2013). Purpose and pleasure 
 PARKMAN, H. W. (1979). Marketable Skills: An Art/Handcraft Program for Trainable Mentally Retarded Young Adults. 
 Education and Training of the Mentally Retarded, 14(4), 295–298.
 
-
-
+Duncan, I., Yarwood-Ross, L., & Haigh, C. (2013). YouTube as a source of clinical skills education. Nurse Education Today, 33(12), 1576–1580. https://doi.org/10.1016/j.nedt.2012.12.013

@@ -42,14 +42,16 @@ The application will location MakerSpaces, shared workshops, and hardware wareho
 Before designing the product, we need to research the constraints of our design and its potential implication on users and the industry. An array of research tasks will help to gain insight into what we aim to achieve with this app and will help us to refine our idea. Good research will lead to good and useful ideas catering to our target user's needs.
 As our concept has been changed and the final idea is not fixed well, we will spend very much in this part to work out a good way to go. 
 
-### Industry Research and Interviews
+### 4.1 Initial Requirements & Design
+
+#### Industry Research and Interviews
 In this phase, we will look into the industry, find some existing solutions and get some insight. We will critique the existing solutions, find their advantages and disadvantages. This research will be useful to find the market niche and come up with better ideas.
 More importantly, we will go to the Edge MakerSpace and talk with the people there to see how is the project working and what is the user requirement, how they share their skills with each other.  The similar things might be done to Bunning and ShareShed depending on our decisions. Then we can figure out the best context for the product. We will do interview both to those organisation and skills providers and skills learner. In this part we are going to settle the perfect context for sharing handcraft skill.
 
-### User Research
+#### User Research
 Users will be one of the most important parts of our project, so this part of the research phase is vital as it begins to investigate the methods that our user demographics will apply to our application. It is essential for us to look at our target users’ behaviors and needs in this stage. This targets the right group of users who want to learn handcraft face-to-face. For safety reason we only include people above eighteen years old.
 
-### Surveys
+#### Surveys
 Surveys will be helpful to understanding what our target users will need and expect. Surveys can be both online and physical and can be targeted towards the users that will be the end users of the application. These surveys will also help us define what kind of service we will deliver to our end users. Surveys will also help us understand what users want and don't want within the application. Also, the key thing we have to check is whether our system attracts user to share their things to other people. We need to see if the context is normal and related to them and if the usability of the product is good.
 
 ### 4.2 Prototype Phase

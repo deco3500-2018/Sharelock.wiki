@@ -19,7 +19,14 @@ Our concept is to allow people to connect with each other based on matching thei
 The purpose of this interview is to conduct a series of tests on the target audience in this Makerspace to test whether our concept meets the user's needs and to collect the user's experience in this place. We will also improve our project by analyzing the user's needs and expectations from the results of the interview
 
 
-## Interview content   
+## Interview content     
+### Prepare question  
+1. How do you find this place? & how it was useful?     
+2. How do you connect with people here? Process?      
+3. For a project did you ever ask anyone for help?     
+4. Do you share skills? & how do you share skills here?     
+5. What motivate you(people) to share skills? / If there is an app designed for this place, would you like to use it?      
+
 ### Peter Musk   
 #### A chemistry Ph.D., been a high school teacher for 12 years, take charge of the Lab. 
 Peter thinks there’s no barrier in this place, people just come around with some good idea and see what they can make. The machines here can satisfy people’s requirement, but more importantly is what they are going to make. He gave an example for people to come here and use 3D printers to make boat bones for their own use and that cost less than buy one.   
@@ -70,7 +77,6 @@ Luie's friend told him about the Edge and they came up together. At here he can 
 + Communication and assistance at work is done primarily through Job board, and the information is also posted on Facebook.   
 + Respondents suggested that video and image features can be added into App to help communicate.   
 + Some interviewees said that when they first came to this place they were confused and could not integrate well into the group until they had induction and communicate with others.
-
 
 
 

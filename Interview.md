@@ -3,9 +3,9 @@ This page is for documenting the interview in 15/09/2018 at The Edge Makerspace.
 + User Evaluation Session Plan   
 + Background & Purpose
 + Interview content   
-+ Evaluation Analysis
++ Analysis
 
-## User Evaluation Session Plan    
+## Interview Session Plan    
 
 Session run by (name): Ali Shahzaib Ali, Peiquan Li, Wanning Tian   
 Team name: Sharelock    
@@ -26,4 +26,4 @@ Do not have a degree， only graduated in High school
 High school student, working on 3D printing.
 
  
-## Evaluation Analysis
+## Analysis

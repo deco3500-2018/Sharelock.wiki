@@ -12,7 +12,9 @@ Team name: Sharelock
 Location of testing: The Edge Makerspace    
 Number of participants: 5
  
-## Background & Purpose
+## Background & Purpose  
+
+
 ## Interview content   
 ### Peter Musk   
 #### A chemistry Ph.D., been a high school teacher for 12 years, take charge of the Lab. 
@@ -33,6 +35,27 @@ The interviewee told us a story about how he first know this place. When he won 
 ### Luie Wilson    
 #### High school student, working on 3D printing.
 Luie's friend told him about the Edge and they came up together. At here he can use the 3D printing machine for free and only pay for the material (not expensive). Like other interviewees, he also valued face to face communication for help, and people here are friendly. But for now, he just does it on his own, but he has asked a supervisor for professional questions. Because he is a high school student (he thought he did not have too much knowledge), he has not shared his skills. He thinks an application to share skills is an awesome idea and he is willing to have a try.
+
+
+###    
+
+![Makerspace1](https://github.com/deco3500-2018/Sharelock/blob/master/makerspace2.JPG)     
+
+![Makerspace2](https://github.com/deco3500-2018/Sharelock/blob/master/makerspace3.JPG)     
+
+![Makerspace3](https://github.com/deco3500-2018/Sharelock/blob/master/makerspace4.JPG)    
+
+![Makerspace4](https://github.com/deco3500-2018/Sharelock/blob/master/makerspace5.JPG)   
+
+![Makerspace5](https://github.com/deco3500-2018/Sharelock/blob/master/makerspace6.JPG)    
+
+![Makerspace6](https://github.com/deco3500-2018/Sharelock/blob/master/makerspace1.JPG)
+
+
+
+
+
+
  
 ## Analysis     
 

@@ -14,7 +14,9 @@ Number of participants: 5
  
 ## Background & Purpose  
 
-Our concept is to allow people to connect with each other based on matching their preferences of what skill they want to learn. This leads us to utilize MakerSpaces as a place for learning and share skills. The target audience is for people living in Brisbane age 18 and above who want to learn and use the machine about the set of specific crafting skills which are related to metal fabrication, sewing, 3D printing, and CNC router. 
+Our concept is to allow people to connect with each other based on matching their preferences of what skill they want to learn. This leads us to utilize MakerSpaces as a place for learning and share skills. The target audience is for people living in Brisbane age 18 and above who want to learn and use the machine about the set of specific crafting skills which are related to metal fabrication, sewing, 3D printing, and CNC router.    
+
+The purpose of this interview is to conduct a series of tests on the target audience in this Makerspace to test whether our concept meets the user's needs and to collect the user's experience in this place. We will also improve our project by analyzing the user's needs and expectations from the results of the interview
 
 
 ## Interview content   

@@ -14,6 +14,8 @@ Number of participants: 5
  
 ## Background & Purpose  
 
+Our concept is to allow people to connect with each other based on matching their preferences of what skill they want to learn. This leads us to utilize MakerSpaces as a place for learning and share skills. The target audience is for people living in Brisbane age 18 and above who want to learn and use the machine about the set of specific crafting skills which are related to metal fabrication, sewing, 3D printing, and CNC router. 
+
 
 ## Interview content   
 ### Peter Musk   

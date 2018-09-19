@@ -1,6 +1,6 @@
 # 15/09/2018 Target User Interview   
 This page is for documenting the interview in 15/09/2018 at The Edge Makerspace. It included the following content:
-+ User Evaluation Session Plan   
++ Interview Session Plan   
 + Background & Purpose
 + Interview content   
 + Analysis

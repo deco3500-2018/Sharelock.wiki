@@ -16,6 +16,7 @@ Number of participants: 5
 ## Interview content   
 ### Peter Musk   
 A chemistry Ph.D., been a high school teacher for 12 years, take charge of the Lab. 
+
 Peter thinks there’s no barrier in this place, people just come around with some good idea and see what they can make. The machines here can satisfy people’s requirement, but more importantly is what they are going to make. He gave an example for people to come here and use 3D printers to make boat bones for their own use and that cost less than buy one.   
 ### Mike    
 A full-time civil engineer, like making things, doing laser& 3D printing& CNC.    

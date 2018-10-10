@@ -1,7 +1,9 @@
 # Sharelock User Test(2018.10.10)
 ## Question 1: How do you understand this concept?
 Interviewee 1: he can clearly understand our concept and he likes this idea, he thinks it will help people connected.
+
 Interviewee 2: he thinks this concept is brilliant and he thinks this will work in real life cases and it can be quite useful.
+
 Interviewee 3: he can understand our concept without any confusion.
 Interviewee 4: she knows this application’s goal is to connect people and share skills.
 Interviewee 5: to him, out concept is quite clear.

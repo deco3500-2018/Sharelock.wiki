@@ -48,6 +48,13 @@ Interviewee 4: for prototype A, she likes the job board idea, for prototype B, s
 
 Interviewee 5: he prefers prototype B.
 
+## Testing
+![Doing Test](https://github.com/deco3500-2018/Sharelock/blob/master/usertest1.jpg)
+![Doing Test](https://github.com/deco3500-2018/Sharelock/blob/master/usertest2.jpg)
+![Doing Test](https://github.com/deco3500-2018/Sharelock/blob/master/usertest3.jpg)
+![Doing Test](https://github.com/deco3500-2018/Sharelock/blob/master/usertest4.jpg)
+
+
 ## Interview Feedbacks
 ### Insight1
 "I don't care the appearance of him, working in the field for 50 years. I am not looking for a husband. What I want is to get those small people back!"  

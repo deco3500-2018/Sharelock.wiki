@@ -58,6 +58,10 @@ Interviewee 5: he prefers prototype B.
 ## Interview Feedbacks
 ### Insight1
 "I don't care the appearance of him, working in the field for 50 years. I am not looking for a husband. What I want is to get those small people back!"  
-Involving general users makes the app meaningful. Apart from the people who are already working in Makerspaces, we can pay attention to the beginners. Analyse more about their user requirement and attract them to start their craft way here. 
+  
+Involving general users makes the app meaningful. Apart from the people who are already working in MakerSpaces, we can pay attention to the beginners. Analyse more about their user requirement and attract them to start their craft way here. We are going to modify the DIY part since my beginner are interested in customised DIY design. Also there can be a function always showing who is in the workshop and who is active and popular. These guarantee the beginner that there is always someone to be accomplished.  
 
-
+### Insight2
+“My mum said that self-praise is no praise."  
+  
+We planned to make user mark themselves in terms of their skills level. The other users will find one to match based on the mark. From 

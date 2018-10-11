@@ -64,4 +64,4 @@ Involving general users makes the app meaningful. Apart from the people who are 
 ### Insight2
 “My mum said that self-praise is no praise."  
   
-We planned to make user mark themselves in terms of their skills level. The other users will find one to match based on the mark. From 
+We planned to make user mark themselves in terms of their skills level. The other users will find one to match based on the mark. From the feedbacks we know it does not make sense because people will mark higher for themselves. According to what Uber and Airbnb did, we can change the self-rating to mutual rating.

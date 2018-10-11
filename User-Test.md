@@ -47,3 +47,8 @@ Interviewee 3: he prefers prototype A.
 Interviewee 4: for prototype A, she likes the job board idea, for prototype B, she likes the category and she thinks this will make it easier to find someone to teach you. Overall, she thinks prototype B gives a clear view.
 
 Interviewee 5: he prefers prototype B.
+
+## Interview Feedbacks
+### Insight1
+"I don't care the appearance of him, working in the field for 50 years. I am not looking for a husband. What I want is to get those small people back!"
+Involving general users is 

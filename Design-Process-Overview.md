@@ -1,10 +1,34 @@
-● Conference poster & Promotional Material: link to this up front so we see it first;
-● Link to the prototype, and instructions for how to deploy and use it, including any
-login credentials;
-● Summary: what is the problem space and how did you address it?
-● Process: how did you tackle this problem? Use images and extended captions to
-explain the design process and how your ideas evolved. Mention any limitations and
-relevant theory.
-● Include a list of who did what in the project.
-● Aim for no more than 1,000 words plus images. References not included in count.
-Reference in any style, but be consistent.
+# SUMMARY
+In one word, we design a mobile application for the people of Brisbane who want to learn and practice a specific set of craft skills, creating a craft sharing community where they can communicate and find projects and shared skills and expertise in shared workshops and Markerspaces around Brisbane.
+According to the research, people who want to learn craft skill always find it hard to get started because it is too expensive to have people teach the skills hand to hand and to find a space and right tools to practice and share their craft work. For those who attend the workshop, they always need a platform that is more focus on their group so that they can post their information in the circle.
+The general social network is too broad to target the right circle.  People learn with video tutorial cannot get the point or find a chance to practice. There is no face to face interaction when learning from a video tutorial, hence, lack of understanding and communication. There is not an existent application that focuses on craft skills, linking beginners, skilled people to use shared workshops and Makerspaces together as a community for skills, knowledge and information sharing. We can do something to help.
+Solution: Skill up, a social mobile application that allows the users to connect with each other based on their preferences of skill they like to learn from the other person. The idea revolves around connecting the people in a space which has the right tools for learning. This leads us to utilize MakerSpaces as a place for learning and sharing skills. Allowing face-to-face interaction to share skills, information knowledge and to form a community. 
+   
+# DESIGN PROCESS:
+## RESEARCH: 
+Initial research was executed to find more information about the domain and to identify the problems and more insights about the domain for the many articles were closely studies and then insights were driven that directed to further research in terms of knowing the users.
+We targeted at people living in Brisbane who are interesting in learning a set of specific craft skills such using metal fabrication work, 3d printing work, woodworking, sewing and other to learn this set of specific skills certain tools and machinery is required to work and for that reason we visited The Edge Makerspace – The Fabrication Lab to get more insights into how user works there and how they are engaged in sharing skills at that space, for that we developed a set of question and interviews were conducted.  We found that people in that space were using a Job skill board to post information, a platform to check the workshop environment and a system to find the right person that can assist on a certain problem. Our major found was finding post-it notes on that Job board that reflects someone request to build a skill board around so people can share a skill. It also recommends making a mobile application just like a dating site where two people can meet and share skills. 
+Reflecting on our insight we come up with two paper prototypes that focus on the important aspects of the application. The discover page, where users can select what skills to learn and who can teach them, setting a meeting page of which Makerspace to choose, a profile page and a skill board page where people can ask for help for any projects. 
+The Medium Fidelity prototypes were designed in XD and Marvel. Two prototypes were designed and A/B testing was conducted with the users. These prototypes had all the important functions that were designed in paper prototypes. Each prototype was tested by the users and questions were asked about their preferred prototype and what function in each prototype they like the most. Other than that our main focus for the second round of user interviews was to evaluate our concepts with the users that either they can easily understand the concept through the prototypes and to find usability issues. The user testing session was successful and we found many aspects to iterate based on what user feel and we selected the one prototype to work on. 
+The finish application is a combination of the Marvel app, and PHP, HTML, CSS and Javascript using links the Marvel apps connects with the external links that show components such as profile function and a selecting a location or Makerspaces to share a skill. 
+Based on the iteration from the user testing few aspects were removed such as ask function that actually works similar to the skill board and rating system was improved to showcase which people are actively participating and reviews from other users rather than a rating system that only reflects users self-evaluation of their skills.
+## PAPER PROTOTYPE
+Reflecting on our insight we come up with two paper prototypes that focus on the important aspects of the application. The discover page, where users can select what skills to learn and who can teach them, setting a meeting page of which Makerspace to choose, a profile page and a skill board page where people can ask for help for any projects. 
+## MEDIUM FIDELITY PROTOTYPE
+The Medium Fidelity prototypes were designed in XD and Marvel. Two prototypes were designed and A/B testing was conducted with the users. These prototypes had all the important functions that were designed in paper prototypes. Each prototype was tested by the users and questions were asked about their preferred prototype and what function in each prototype they like the most. Other than that our main focus for the second round of user interviews was to evaluate our concepts with the users that either they can easily understand the concept through the prototypes and to find usability issues. The user testing session was successful and we found many aspects to iterate based on what user feel and we selected the one prototype to work on. 
+## HIGH FIDELITY PROTOTYPE
+The finish application is a combination of the Marvel app, and PHP, HTML, CSS and Javascript using links the Marvel apps connects with the external links that show components such as profile function and a selecting a location or Makerspaces to share a skill. 
+Based on the iteration from the user testing few aspects were removed such as ask function that actually works similar to the skill board and rating system was improved to showcase which people are actively participating and reviews from other users rather than a rating system that only reflects users self-evaluation of their skills.
+## FINAL PRODUCT
+In our app, we have three main functions. First, it provides a skill board for users to post information about projects, human resource, technical questions and upcoming event etc. Having this platform on hand, everyone gets a fast access to the circle. 
+Secondly, a powerful category to about the craft technology and who is working in that field that users can join and share skills. Also, a list about how people like this people.
+Thirdly, a Brisbane map view of all the shared workshop and the basic information of them with a link to the official website. This map is useful when the user searches the appropriate workshop and makes an appointment with others.  
+  
+  
+# CONTRIBUTION
+* Team Leader: Shahzaib Ali
+* Lead UXdesigner: Huanmin Fu
+* User Research / Evaluation, Introducing & Interview: Shahzaib Ali, Huanmin Fu
+* User Research / Evaluation, Recording & Analysis: Wanning Tian, Peiquan Li 
+* Prototype Developer & UI Designer (A/B mode): Shahzaib Ali, Huanmin Fu
+* Database Developer & Web Designer: Wanning Tian, Peiquan Li

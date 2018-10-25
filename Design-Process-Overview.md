@@ -20,9 +20,10 @@ The Medium Fidelity prototypes were designed in XD and Marvel. Two prototypes we
 The finish application is a combination of the Marvel app, and PHP, HTML, CSS and Javascript using links the Marvel apps connects with the external links that show components such as profile function and a selecting a location or Makerspaces to share a skill. 
 Based on the iteration from the user testing few aspects were removed such as ask function that actually works similar to the skill board and rating system was improved to showcase which people are actively participating and reviews from other users rather than a rating system that only reflects users self-evaluation of their skills.
 ## FINAL PRODUCT
-In our app, we have three main functions. First, it provides a skill board for users to post information about projects, human resource, technical questions and upcoming event etc. Having this platform on hand, everyone gets a fast access to the circle. 
-Secondly, a powerful category to about the craft technology and who is working in that field that users can join and share skills. Also, a list about how people like this people.
-Thirdly, a Brisbane map view of all the shared workshop and the basic information of them with a link to the official website. This map is useful when the user searches the appropriate workshop and makes an appointment with others.  
+n our app, we have three main functions. The UI style is in a sharp and hale style, using Hot magenta as the theme colour.
+First, it provides a skill board for users to post information about projects, human resource, technical questions and upcoming event etc. Having this platform on hand, everyone gets a fast access to the circle. In the prototype, it is available to post comment and images like normal social net work.
+Secondly, a powerful category to about the craft technology and who is working in that field that users can join and share skills. Also, a list about how people like this people. You can message them or view the profile by a simple click. Apart from individual skill category, we sill provide a group project function on top tag, where user can view and join different group doing with different amazing projects.
+Thirdly, a Brisbane map view of all the shared workshop and the basic information of them with a link to the official website. This map is useful when the user searches the appropriate workshop and makes an appointment with others.
   
   
 # CONTRIBUTION

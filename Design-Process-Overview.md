@@ -13,18 +13,26 @@ The Medium Fidelity prototypes were designed in XD and Marvel. Two prototypes we
 The finish application is a combination of the Marvel app, and PHP, HTML, CSS and Javascript using links the Marvel apps connects with the external links that show components such as profile function and a selecting a location or Makerspaces to share a skill. 
 Based on the iteration from the user testing few aspects were removed such as ask function that actually works similar to the skill board and rating system was improved to showcase which people are actively participating and reviews from other users rather than a rating system that only reflects users self-evaluation of their skills.
 ## PAPER PROTOTYPE
-Reflecting on our insight we come up with two paper prototypes that focus on the important aspects of the application. The discover page, where users can select what skills to learn and who can teach them, setting a meeting page of which Makerspace to choose, a profile page and a skill board page where people can ask for help for any projects. 
+Reflecting on our insight we come up with two paper prototypes that focus on the important aspects of the application. The discover page, where users can select what skills to learn and who can teach them, setting a meeting page of which Makerspace to choose, a profile page and a skill board page where people can ask for help for any projects.   
+![Paper prototype](https://github.com/deco3500-2018/Sharelock/blob/master/Wireframe%20Sketches.jpg)   
+![Wireframe of Low-Fi prototypeA](https://github.com/deco3500-2018/Sharelock/blob/master/proto1.0-01.png)  
+ 
+
 ## MEDIUM FIDELITY PROTOTYPE
-The Medium Fidelity prototypes were designed in XD and Marvel. Two prototypes were designed and A/B testing was conducted with the users. These prototypes had all the important functions that were designed in paper prototypes. Each prototype was tested by the users and questions were asked about their preferred prototype and what function in each prototype they like the most. Other than that our main focus for the second round of user interviews was to evaluate our concepts with the users that either they can easily understand the concept through the prototypes and to find usability issues. The user testing session was successful and we found many aspects to iterate based on what user feel and we selected the one prototype to work on. 
+The Medium Fidelity prototypes were designed in XD and Marvel. Two prototypes were designed and A/B testing was conducted with the users. These prototypes had all the important functions that were designed in paper prototypes. Each prototype was tested by the users and questions were asked about their preferred prototype and what function in each prototype they like the most. Other than that our main focus for the second round of user interviews was to evaluate our concepts with the users that either they can easily understand the concept through the prototypes and to find usability issues. The user testing session was successful and we found many aspects to iterate based on what user feel and we selected the one prototype to work on.  
+Go to the prototype link: https://marvelapp.com/3f2336d  
+  
+
 ## HIGH FIDELITY PROTOTYPE
 The finish application is a combination of the Marvel app, and PHP, HTML, CSS and Javascript using links the Marvel apps connects with the external links that show components such as profile function and a selecting a location or Makerspaces to share a skill. 
-Based on the iteration from the user testing few aspects were removed such as ask function that actually works similar to the skill board and rating system was improved to showcase which people are actively participating and reviews from other users rather than a rating system that only reflects users self-evaluation of their skills.
+Based on the iteration from the user testing few aspects were removed such as ask function that actually works similar to the skill board and rating system was improved to showcase which people are actively participating and reviews from other users rather than a rating system that only reflects users self-evaluation of their skills.  
+
 ## FINAL PRODUCT
 In our app, we have three main functions. The UI style is in a sharp and hale style, using Hot magenta as the theme colour.
 First, it provides a skill board for users to post information about projects, human resource, technical questions and upcoming event etc. Having this platform on hand, everyone gets a fast access to the circle. In the prototype, it is available to post comment and images like normal social net work.
 Secondly, a powerful category to about the craft technology and who is working in that field that users can join and share skills. Also, a list about how people like this people. You can message them or view the profile by a simple click. Apart from individual skill category, we sill provide a group project function on top tag, where user can view and join different group doing with different amazing projects.
 Thirdly, a Brisbane map view of all the shared workshop and the basic information of them with a link to the official website. This map is useful when the user searches the appropriate workshop and makes an appointment with others.
-  
+Go to the prototype link: https://marvelapp.com/a2a6g3e/screen/49387951  
   
 # CONTRIBUTION
 * Team Leader: Shahzaib Ali

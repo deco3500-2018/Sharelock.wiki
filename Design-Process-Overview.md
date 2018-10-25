@@ -27,7 +27,6 @@ Thirdly, a Brisbane map view of all the shared workshop and the basic informatio
   
 # CONTRIBUTION
 * Team Leader: Shahzaib Ali
-* Lead UXdesigner: Huanmin Fu
 * User Research / Evaluation, Introducing & Interview: Shahzaib Ali, Huanmin Fu
 * User Research / Evaluation, Recording & Analysis: Wanning Tian, Peiquan Li 
 * Prototype Developer & UI Designer (A/B mode): Shahzaib Ali, Huanmin Fu

@@ -52,7 +52,9 @@ We use MySQL database to store users’ basic information and use PHP to pull ou
 
 
 
-# CONCLUSION  
+# CONCLUSION     
+
+In summary, our team produced a mobile application that provides a platform for skill sharing to create a process-sharing community that helps people learn and practice a specific set of process skills. We use Adobe XD, Marvel, and a series of web technologies like HTML/CSS/JAVASCRIPT/PHP to help us implement our concepts. In the process of design and implementation, we have achieved the following achievements. First of all, our products are greatly different in form of similar products on the market, breaking with the traditional way of sharing skills using video tutorials and creating a craft sharing community to promote face-to-face communication. Second, the product was produced based on a lot of research and actual user interview during the design and production process and we also frequently visited Makerspace to interview the potential user groups to meet the actual requirements of the target audience. In addition, our mobile app can not only give mobile phone access to newcomers to join the community but also allows frequent users of Makerspace to sharing skills and collaborate on projects in the community. Finally, in the showcase, people expressed appreciation for the innovation and practicality of our idea and said that they would look forward to the specific implementation and use of mobile applications.
 
 # CONTRIBUTION
 * Team Leader: Shahzaib Ali

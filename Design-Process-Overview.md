@@ -36,6 +36,24 @@ Secondly, a powerful category to about the craft technology and who is working i
 Thirdly, a Brisbane map view of all the shared workshop and the basic information of them with a link to the official website. This map is useful when the user searches the appropriate workshop and makes an appointment with others.
 Go to the prototype link: https://marvelapp.com/a2a6g3e/screen/49387951  
   
+### Main Function  
+* Profiles screens
+At the first round of user testing, we found that our profile pages have some problems. The main issue is about the rating system. Our target users thought using circles and score to evaluating a person is more obvious and interactive than using stars. So we change the view, below are the profile screens:  
+![](https://github.com/deco3500-2018/Sharelock/blob/master/Picture1.png)  
+
+* The profile page should be including personal information, professional skills, qualifications and experience (like CV), so people can better know a person’s ability, we also include this function, to allow users to see the uploaded files of qualifications. People should also be able to edit their profile pages, and in the edit page, people can upload their qualification files (in .jpg or .png). Also, we include the links to personal Facebook, Twitter, Instagram and Google+ pages, so users can better know a person. below is the edit page:  
+![](https://github.com/deco3500-2018/Sharelock/blob/master/Picture2.png)  
+  
+* Map screen  
+One of our key features is to encourage people to meet offline, so map function is vital. We use Google Maps API to achieve this function, below is the screen of our map function, we already marked four Makerspaces in Brisbane so users can choose one of them to meet.  
+![](https://github.com/deco3500-2018/Sharelock/blob/master/Picturez.png)  
+* Database  
+We use MySQL database to store users’ basic information and use PHP to pull out data from MySQL and show them at the web page. The information include name, phone number, professional skills, availability status etc.  
+
+
+
+# CONCLUSION  
+
 # CONTRIBUTION
 * Team Leader: Shahzaib Ali
 * User Research / Evaluation, Introducing & Interview: Shahzaib Ali, Huanmin Fu

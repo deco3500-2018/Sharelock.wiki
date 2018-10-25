@@ -21,6 +21,8 @@ Reflecting on our insight we come up with two paper prototypes that focus on the
 ## MEDIUM FIDELITY PROTOTYPE
 The Medium Fidelity prototypes were designed in XD and Marvel. Two prototypes were designed and A/B testing was conducted with the users. These prototypes had all the important functions that were designed in paper prototypes. Each prototype was tested by the users and questions were asked about their preferred prototype and what function in each prototype they like the most. Other than that our main focus for the second round of user interviews was to evaluate our concepts with the users that either they can easily understand the concept through the prototypes and to find usability issues. The user testing session was successful and we found many aspects to iterate based on what user feel and we selected the one prototype to work on.  
 Go to the prototype link: https://marvelapp.com/3f2336d  
+![](https://github.com/deco3500-2018/Sharelock/blob/master/Screen%20Shot%202018-10-25%20at%2020.04.58.png)  
+![](https://github.com/deco3500-2018/Sharelock/blob/master/Screen%20Shot%202018-10-25%20at%2020.05.08.png)
   
 
 ## HIGH FIDELITY PROTOTYPE

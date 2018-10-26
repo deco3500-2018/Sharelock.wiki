@@ -16,7 +16,7 @@ Based on the low fidelity we design our medium-fidelity prototypes. These protot
 
 
 ## LOW FIDELITY PROTOTYPE
-Insights from the users provide us design opportunity to came up with two low fidelity prototypes or wireframes. These prototypes provide the basic functionality of the application. We design an mobile application as it is easier and it can be used anywhere anytime which make it flexible to use. 
+Insights from the users provide us design opportunity to came up with two low fidelity prototypes or wireframes. These prototypes provide the basic functionality of the application. We design an mobile application as it is easier and it can be used anywhere anytime which make it flexible to use. The first prototype has a basic function of finding people based on their skills and filtering function which is shown is discover page, it also has the location function where people can select the location to share their skills and work together and learn and lastly a skillboard page where people can post what they want to learn and other people can reply them back. The second prototype has a matching function which we initially mentioned in our proposal that allows one user to exchange skills based on the preferences wh
 ![Paper prototype](https://github.com/deco3500-2018/Sharelock/blob/master/Wireframe%20Sketches.jpg)   
 ![Wireframe of Low-Fi prototypeA](https://github.com/deco3500-2018/Sharelock/blob/master/proto1.0-01.png)  
  

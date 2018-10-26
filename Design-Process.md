@@ -82,3 +82,10 @@ https://www.freepik.com/free-icon/sewing-machine_745611.htm
 Icons used for cartoon user profile and in group page:
 https://www.freepik.com/free-vector/people-icons-collection_1024244.htm
 
+Functions: 
+https://bootsnipp.com/snippets/z4P39
+
+Article:
+Hamouda, H. A., Hussein, M. M., Sharaf-El-Deen, M. H., Abdel-Aziz, N. M., & Hanna, S. M. (2011). Face-back: who is the illiterate again? (p. 953). ACM Press. https://doi.org/10.1145/1979742.1979503
+
+

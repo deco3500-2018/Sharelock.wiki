@@ -67,3 +67,4 @@ In summary, our team produced a mobile application that provides a platform for 
 * Database Developer & Web Designer: Wanning Tian, Peiquan Li
 
 # REFERENCES
+https://bootsnipp.com/snippets/z4P39

@@ -26,25 +26,25 @@ Interviewee 4: she knows this application’s goal is to connect people and shar
 
 Interviewee 5: to him, out concept is quite clear.
 ### Question 2: Which function satisfied you the most?
-Interviewee 1: he likes the matching system most, and he thinks it will be a key function of this application.
+Interviewee 1: he likes the matching system in the Prototype A, and he thinks it will be a key function of this application. 
 
-Interviewee 2: he likes the rating system, he thinks using stars to show how people are good at skills is clear for users to know who to ask for help.
+Interviewee 2: he likes the rating system, he thinks using stars to show how people are good at skills is clear for users to know who to ask for help, so the like the filtering system in Prototype B.
 
-Interviewee 3: he thinks the matching system is important.
+Interviewee 3: he thinks the matching system is important from Prototype A.
 
-Interviewee 4: job board and skill categories.
+Interviewee 4: Skillboard and skill categories for selecting people from Prototype B.
 
-Interviewee 5: he thinks people like this chat type social application, they don't need to make phone calls, just use messages to contact other people.
+Interviewee 5: He works on laser cutting and people hire him a lot for that, he thinks that prototype B would be easier for people to find him whenever they want. He also mentions that people will like this chat type social application, they don't need to make phone calls, just use messages to contact other people is what people do now a days.
 ### Question 3: Are you willing to share skills with strangers?
-Interviewee 1: definitely, he is willing to share with anyone.
+Interviewee 1: Definitely, he is willing to share with anyone.
 
-Interviewee 2: happy to do that.
+Interviewee 2: Happy to do that.
 
-Interviewee 3: he has been doing this all the time.
+Interviewee 3: He has been sharing his work with everyone all the time.
 
-Interviewee 4: willing to.
+Interviewee 4: Willing to.
 
-Interviewee 5: for him, he is not interested in other people’s skills or share skills with others, he just wants to make profits.
+Interviewee 5: For him, he is not interested in other people’s skills or share skills with others, he just wants to make profits. 
 ### Question 4: What else the app can do to make it better?
 Interviewee 1: he thinks the rating system can be improved. Like, include more evaluating factors rather than just qualifications.
 
@@ -76,19 +76,18 @@ Interviewee 5: he prefers prototype B.
 ### Insight1
 "I don't care the appearance of him, working in the field for 50 years. I am not looking for a husband. What I want is to get those small people back!"  
   
-* Involving general users makes the app meaningful. Apart from the people who are already working in MakerSpaces, we can pay attention to the beginners. Analyse more about their user requirement and attract them to start their craft way here. We are going to modify the DIY part since my beginner are interested in customised DIY design. Also there can be a function always showing who is in the workshop and who is active and popular. These guarantee the beginner that there is always someone to be accomplished as your peer.  
-
+* Involving general users make the app meaningful. Apart from the people who are already working in MakerSpaces, we can pay attention to the small people. Small people according to the user means people who have no qualification and are self-learned and can work same as the qualified people should be part of the system. Involving people based on qualification was what we focused on our application. This became a challenge of how to add the small people back so that they can also contribute and share what they have learned with other people around. 
 ### Insight2
 “My mum said that self-praise is no praise."  
   
-* We planned to make user mark themselves in terms of their skills level. The other users will find someone to match just based on the mark. From the feedbacks, we know it does not make sense because people will mark higher for themselves. According to what Uber and Airbnb did, we can change the self-rating to mutual rating and add a comment function as a reference. After each collaboration, our app allows users to comment and rate each other. The trust system here will promote everyone’s willingness to work and make them more committed to the task here. Judging people with what other people said will be more reliable.  
+* We planned to make user mark themselves in terms of their skills level. The other users will find someone to match just based on the mark. From the feedback, we know it does not make sense because people will mark higher for themselves. According to what Uber and Airbnb did, we can change the self-rating to mutual rating and add a comment function as a reference. After each collaboration, our app allows users to comment and rate each other. The trust system here will promote everyone’s willingness to work and make them more committed to the task here. Judging people with what other people said will be more reliable.  
 
 ### Insight3
 "I don't care what they want, I just want to come and learn."
   
-* There is a problem in user story. We pushed the user to choose a skill to share and exchange with others. For a beginner, they might have no skill to share but just want to learn here. They cannot select a skill before the matching function at all. Since we found it so valuable to engage more beginners to craft skills, we have to reconsider the function mechanism and balance the different user requirement for different group.Therefore, we also need to discuss whether the matching system needs a novice channel, or directly make it a free browsing function in the form of a directory.
+* There is a problem in the user story. We pushed the user to choose a skill to share and exchange with others. For a beginner, they might have no skill to share but just want to learn here. They cannot select a skill before the matching function at all. Since we found it so valuable to engage more beginners to craft skills, we have to reconsider the function mechanism and balance the different user requirement for a different group. Therefore, we also need to discuss whether the matching system needs a novice channel, or directly make it a free browsing function in the form of a directory.
 
 ### Insight4
-“Sometime I just wanted to know what's happening here. What if I come but no one is here?”
+“Sometimes I just wanted to know what's happening here. What if I come but no one is here?”
   
-* This gentleman understood our design very well and he proposed that we need a feature for the event. Many times there are very few people in this workshop, and occasionally there is no one. For matching users, they can determine the location and time themselves, which is all good. But for novice users, they need more instant information of this workshop in case they have to go back home. We will lose the users if they experience such thing for once. Therefore, we need an area to display information about the time and people of the workshop.
+* This gentleman understood our design very well and he proposed that we need a feature for the event. Many times there are very few people in this workshop, and occasionally there is no one. For matching users, they can determine the location and time themselves, which is all good. But for novice users, they need more instant information about this workshop in case they have to go back home. We will lose the users if they experience such thing for once. Therefore, we need an area to display information about the time and people of the workshop.

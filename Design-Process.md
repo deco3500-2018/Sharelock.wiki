@@ -16,7 +16,7 @@ Based on the low fidelity we design our medium-fidelity prototypes. These protot
 
 
 ## LOW FIDELITY PROTOTYPE
-Reflecting on our insight we come up with two paper prototypes that focus on the important aspects of the application. The discover page, where users can select what skills to learn and who can teach them, setting a meeting page of which Makerspace to choose, a profile page and a skill board page where people can ask for help for any projects.   
+Insights from the users provide us design opportunity to came up with two low fidelity prototype
 ![Paper prototype](https://github.com/deco3500-2018/Sharelock/blob/master/Wireframe%20Sketches.jpg)   
 ![Wireframe of Low-Fi prototypeA](https://github.com/deco3500-2018/Sharelock/blob/master/proto1.0-01.png)  
  

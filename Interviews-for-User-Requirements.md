@@ -71,12 +71,12 @@ Luie's friend told him about the Edge and they came up together. At here he can 
 ## Analysis     
 
 ### Insights Gained
-+ Based on the observations of the machines and facilities included in The Edge Makerspace, we have limited the target user.  
-+ According to the interview, most people find this place through friend recommendation, which indicates that few people know about this place. In addition, people come to this place based on their own interests and hobbies.   
-+ Respondents indicated that people here are mainly using face-to-face communication.   
-+ Communication and assistance at work is done primarily through Job board, and the information is also posted on Facebook.   
-+ Respondents suggested that video and image features can be added into App to help communicate.   
-+ Some interviewees said that when they first came to this place they were confused and could not integrate well into the group until they had induction and communicate with others.
++ Based on the observations of the machines and facilities included in The Edge Makerspace, we have limited the target user, narrow down the skill set to match the machines a and tools around these spaces.   
++ According to the interview, most people find this place through friend recommendation, which indicates that few people know about this place. In addition, people come to this place based on their own interests and hobbies. This indicates that our application can help these places to get more people around.   
++ Respondents indicated that people here are mainly using face-to-face communication. Which we focused on after reflecting on the academic research mentioned in the proposal.    
++ Communication and assistance at work is done primarily through Job board. This insight indicates that people make post-it notes and post it to a Job board which helps them communicate with other members in the workshop, for instance, which person to contact for Laser cutting. On that board, we found a note which mentions a need for skill sharing around that space and suggestion to make a mobile application like a dating app or a skill board. 
++ Respondents suggested that video and image features can be added into App to help communicate the message better.   
++ Some interviewees said that when they first came to this place they were confused and could not integrate well into the groups until they had induction and communicate with others.
 
 
 

@@ -16,13 +16,13 @@ Based on the low fidelity we design our medium-fidelity prototypes. These protot
 
 
 ## LOW FIDELITY PROTOTYPE
-Insights from the users provide us design opportunity to came up with two low fidelity prototypes or wireframes. These prototypes provide the basic functionality of the application. We design an mobile application as it is easier and it can be used anywhere anytime which make it flexible to use. The first prototype has a basic function of finding people based on their skills and filtering function which is shown is discover page, it also has the location function where people can select the location to share their skills and work together and learn and lastly a skillboard page where people can post what they want to learn and other people can reply them back. The second prototype has a matching function which we initially mentioned in our proposal that allows one user to exchange skills based on the preferences wh
+Insights from the users provide us design opportunity to came up with two low fidelity prototypes or wireframes. These prototypes provide the basic functionality of the application. We design an mobile application as it is easier and it can be used anywhere anytime which make it flexible to use. The first prototype has a basic function of finding people based on their skills and filtering function which is shown is discover page, it also has the location function where people can select the location to share their skills and work together and learn and lastly a skillboard page where people can post what they want to learn and other people can reply them back. The second prototype has a matching function which is initially mentioned in our proposal that allows one user to exchange skills based on the preferences which reflect the finding one to join page, the other pages from that prototype are a basic function of message and profile. Below are the images of the prototypes.
 ![Paper prototype](https://github.com/deco3500-2018/Sharelock/blob/master/Wireframe%20Sketches.jpg)   
 ![Wireframe of Low-Fi prototypeA](https://github.com/deco3500-2018/Sharelock/blob/master/proto1.0-01.png)  
  
 
 ## MEDIUM FIDELITY PROTOTYPE
-The Medium Fidelity prototypes were designed in XD and Marvel. Two prototypes were designed and A/B testing was conducted with the users. These prototypes had all the important functions that were designed in paper prototypes. Each prototype was tested by the users and questions were asked about their preferred prototype and what function in each prototype they like the most. Other than that our main focus for the second round of user interviews was to evaluate our concepts with the users that either they can easily understand the concept through the prototypes and to find usability issues. The user testing session was successful and we found many aspects to iterate based on what user feel and we selected the one prototype to work on.  
+The Medium Fidelity prototypes were designed in XD and Marvel. These prototypes were based on the low-fidelity prototype will all the similar functions. The prototype a contains an additional function of DIY where people can ask for help in making something. Two prototypes were designed and A/B testing was conducted with the users. These prototypes had all the important functions that were designed in paper prototypes. Each prototype was tested by the users and questions were asked about their preferred prototype and what function in each prototype they like the most. Other than that our main focus for the second round of user interviews was to evaluate our concepts with the users that either they can easily understand the concept through the prototypes and to find usability issues. The insight we gain from the testing reflects that one user wants people with no qualification but experience that are self-learned to be included in the application for sharing skills and contributing to help others. The other insights were related to add the rating functions where on user can rate the other user and provide the reviews and it can also show the rate of activeness of the person, that how frequently they share skills or how active they are, so other users can easily make a decision to select a person that they want to work with. Overall, user testing session was successful and we found many aspects to iterate based on what user evaluation and we selected the one prototype to work based on the votes of functionalities and the interface that majority of user likes.   
 Go to the prototype link: https://marvelapp.com/3f2336d  
 ![](https://github.com/deco3500-2018/Sharelock/blob/master/Screen%20Shot%202018-10-25%20at%2020.04.58.png)  
 ![](https://github.com/deco3500-2018/Sharelock/blob/master/Screen%20Shot%202018-10-25%20at%2020.05.08.png)
@@ -30,7 +30,8 @@ Go to the prototype link: https://marvelapp.com/3f2336d
 
 ## HIGH FIDELITY PROTOTYPE
 The finish application is a combination of the Marvel app, and PHP, HTML, CSS and Javascript using links the Marvel apps connects with the external links that show components such as profile function and a selecting a location or Makerspaces to share a skill. 
-Based on the iteration from the user testing few aspects were removed such as ask function that actually works similar to the skill board and rating system was improved to showcase which people are actively participating and reviews from other users rather than a rating system that only reflects users self-evaluation of their skills.  
+
+Based on the iteration from the user testing prototype B was selected, few aspects were removed from the prototype such as ask function that actually works similar to the skill board and rating system was improved to showcase which people are actively participating and reviews from other users rather than a rating system that only reflects users self-evaluation of their skills. The experience section was added in the profile where the user can add the experience or pictures of what they have made and provide reference number of a person they have worked for validation purposes. This was included for people who have no qualifications but are good at certain skills and are self-learned. 
 
 ## FINAL PRODUCT
 The finish application is a combination of the Marvel app, and PHP, HTML, CSS and Javascript using links the Marvel apps connects with the external links that show components such as profile function and a selecting a location or Makerspaces to share a skill. In our app, we have three main functions. The UI style simple and easy to understand, consist of Hot magenta as the theme colour, and minimal icons for easy and quick interactions. 
@@ -67,4 +68,17 @@ In summary, our team produced a mobile application that provides a platform for 
 * Database Developer & Web Designer: Wanning Tian, Peiquan Li
 
 # REFERENCES
-https://bootsnipp.com/snippets/z4P39
+
+
+Inspirations:
+CNC machine icon: 
+https://iconscout.com/icon/cnc-machine-3
+Wood Working icon:
+https://www.iconfinder.com/icons/489794/build_building_construction_electric_saw_tool_woodwork_icon
+Laser cutting icon:
+https://thenounproject.com/term/laser/190353/
+Sewing Icon:
+https://www.freepik.com/free-icon/sewing-machine_745611.htm 
+Icons used for cartoon user profile and in group page:
+https://www.freepik.com/free-vector/people-icons-collection_1024244.htm
+

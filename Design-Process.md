@@ -73,14 +73,19 @@ In summary, our team produced a mobile application that provides a platform for 
 Inspirations:
 CNC machine icon: 
 https://iconscout.com/icon/cnc-machine-3
+
 Wood Working icon:
 https://www.iconfinder.com/icons/489794/build_building_construction_electric_saw_tool_woodwork_icon
+
 Laser cutting icon:
 https://thenounproject.com/term/laser/190353/
+
 Sewing Icon:
 https://www.freepik.com/free-icon/sewing-machine_745611.htm 
+
 Icons used for cartoon user profile and in group page:
 https://www.freepik.com/free-vector/people-icons-collection_1024244.htm
+
 
 Functions: 
 https://bootsnipp.com/snippets/z4P39

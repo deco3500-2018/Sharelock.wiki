@@ -93,4 +93,13 @@ https://bootsnipp.com/snippets/z4P39
 Article:
 Hamouda, H. A., Hussein, M. M., Sharaf-El-Deen, M. H., Abdel-Aziz, N. M., & Hanna, S. M. (2011). Face-back: who is the illiterate again? (p. 953). ACM Press. https://doi.org/10.1145/1979742.1979503
 
+Majid, S., Yang, P., Lei, H., & Haoran, G. (2014). Knowledge Sharing by Students: Preference for Online Discussion Board vs Face-to-Face Class Participation. In K. Tuamsuk, A. Jatowt, & E. Rasmussen (Eds.), The Emergence of Digital Libraries – Research and Practices (Vol. 8839, pp. 149–159). Cham: Springer International Publishing. https://doi.org/10.1007/978-3-319-12823-8_16
+
+Liddle, J. L. M., Parkinson, L., & Sibbritt, D. W. (2013). Purpose and pleasure in late life: Conceptualising older women’s participation in art and craft activities. Journal of Aging Studies, 27(4), 330–338. https://doi.org/10.1016/j.jaging.2013.08.002
+
+Duncan, I., Yarwood-Ross, L., & Haigh, C. (2013). YouTube as a source of clinical skills education. Nurse Education Today, 33(12), 1576–1580. https://doi.org/10.1016/j.nedt.2012.12.013
+
+
+
+
 

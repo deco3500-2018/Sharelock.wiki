@@ -16,7 +16,7 @@ Based on the low fidelity we design our medium-fidelity prototypes. These protot
 
 
 ## LOW FIDELITY PROTOTYPE
-Insights from the users provide us design opportunity to came up with two low fidelity prototype
+Insights from the users provide us design opportunity to came up with two low fidelity prototypes or wireframes. These prototypes provide the basic functionality of the application. We design an mobile application as it is easier and it can be used anywhere anytime which make it flexible to use. 
 ![Paper prototype](https://github.com/deco3500-2018/Sharelock/blob/master/Wireframe%20Sketches.jpg)   
 ![Wireframe of Low-Fi prototypeA](https://github.com/deco3500-2018/Sharelock/blob/master/proto1.0-01.png)  
  
@@ -33,9 +33,9 @@ The finish application is a combination of the Marvel app, and PHP, HTML, CSS an
 Based on the iteration from the user testing few aspects were removed such as ask function that actually works similar to the skill board and rating system was improved to showcase which people are actively participating and reviews from other users rather than a rating system that only reflects users self-evaluation of their skills.  
 
 ## FINAL PRODUCT
-The finish application is a combination of the Marvel app, and PHP, HTML, CSS and Javascript using links the Marvel apps connects with the external links that show components such as profile function and a selecting a location or Makerspaces to share a skill. In our app, we have three main functions. The UI style is in a sharp and hale style, using Hot magenta as the theme colour.
+The finish application is a combination of the Marvel app, and PHP, HTML, CSS and Javascript using links the Marvel apps connects with the external links that show components such as profile function and a selecting a location or Makerspaces to share a skill. In our app, we have three main functions. The UI style simple and easy to understand, consist of Hot magenta as the theme colour, and minimal icons for easy and quick interactions. 
 First, it provides a skill board for users to post information about projects, human resource, technical questions and upcoming event etc. Having this platform on hand, everyone gets a fast access to the circle. In the prototype, it is available to post comment and images like in a normal social network application. 
-Secondly, a powerful category to about the craft technology and who is working in that field that users can join and share skills. Also, a list about how people like this people. You can message them or view the profile by a simple click. Apart from individual skill category, we sill provide a group project function on top tag, where user can view and join different group doing with different amazing projects.
+Secondly, a powerful category to about the craft technology and who is working in that field that users can join and share skills. Also, a list about how people like this people. You can message them or view the profile by a simple click. Apart from individual skill category, we also provide a group project function on the top tag, where the user can view and join a different group working on different amazing projects.
 Thirdly, a Brisbane map view of all the shared workshop and the basic information of them with a link to the official website. This map is useful when the user searches the appropriate workshop and makes an appointment with others.
 Go to the prototype link: https://marvelapp.com/a2a6g3e/screen/49387951  
   
@@ -51,17 +51,19 @@ At the first round of user testing, we found that our profile pages have some pr
 One of our key features is to encourage people to meet offline, so map function is vital. We use Google Maps API to achieve this function, below is the screen of our map function, we already marked four Makerspaces in Brisbane so users can choose one of them to meet.  
 ![](https://github.com/deco3500-2018/Sharelock/blob/master/Picturez.png)  
 * Database  
-We use MySQL database to store users’ basic information and use PHP to pull out data from MySQL and show them at the web page. The information include name, phone number, professional skills, availability status etc.  
+We use MySQL database to store users’ basic information and use PHP to pull out data from MySQL and show them at the web page. The information includes name, phone number, professional skills, availability status etc.  
 
 
 
 # CONCLUSION     
 
-In summary, our team produced a mobile application that provides a platform for skill sharing to create a process-sharing community that helps people learn and practice a specific set of process skills. We use Adobe XD, Marvel, and a series of web technologies like HTML/CSS/JAVASCRIPT/PHP to help us implement our concepts. In the process of design and implementation, we have achieved the following achievements. First of all, our products are greatly different in form of similar products on the market, breaking with the traditional way of sharing skills using video tutorials and creating a craft sharing community to promote face-to-face communication. Second, the product was produced based on a lot of research and actual user interview during the design and production process and we also frequently visited Makerspace to interview the potential user groups to meet the actual requirements of the target audience. In addition, our mobile app can not only give mobile phone access to newcomers to join the community but also allows frequent users of Makerspace to sharing skills and collaborate on projects in the community. Finally, in the showcase, people expressed appreciation for the innovation and practicality of our idea and said that they would look forward to the specific implementation and use of mobile applications. Along with our achievements, we have some opportunity for improvement. In the future we can further enrich the content of our products by adding more functional sections, optimizing existing features while also refining them to distinguish them from existing Google + discussion groups. In addition, our existing mobile app is a mixture of prototype and web pages, and in the future, our team will translate this concept into practical applications if there is a chance.
+In summary, our team produced a mobile application that provides a platform for skill sharing to create a process-sharing community that helps people learn and practice a specific set of process skills. We use Adobe XD, Marvel, and a series of web technologies like HTML/CSS/JAVASCRIPT/PHP to help us implement our concepts. In the process of design and implementation, we have achieved the following achievements. First of all, our products are greatly different in form of similar products on the market, breaking with the traditional way of sharing skills using video tutorials and creating a craft sharing community to promote face-to-face communication. It is unique and the only platform that not only helps people to find other people to share the skills but also provides a place where they can find the right machines an tools to work and share skills which are easily available at Makerspaces and shared workshops around Brisbane. This, on the other hand, can also help these Makerspaces and shared workshops to get more people in terms of reach for which they spend a lot of money on marketing and calling people to work. Second, the product was produced based on a lot of research and actual user interview during the design and production process and we also frequently visited Makerspace to interview the potential user groups to meet the actual requirements of the target audience. In addition, our mobile app can not only give access to newcomers to join the community but also allows frequent users of Makerspace to sharing skills and collaborate on projects in the community. Finally, in the showcase, people expressed appreciation for the innovation and practicality of our idea and said that they would look forward to the specific implementation and use of mobile applications. Along with our achievements, we have some opportunity for improvement. In the future we can further enrich the content of our products by adding more functional sections, optimizing existing features while also refining them to distinguish them from existing Google + discussion groups. In addition, our existing mobile app is a mixture of prototype and web pages, and in the future, our team will translate this concept into practical applications if there is a chance.
 
 # CONTRIBUTION
-* Team Leader: Shahzaib Ali
-* User Research / Evaluation, Introducing & Interview: Shahzaib Ali, Huanmin Fu
+* Team Leader: Ali Shahzaib Ali
+* User Research / Evaluation, Introducing & Interview: Ali Shahzaib Ali, Huanmin Fu
 * User Research / Evaluation, Recording & Analysis: Wanning Tian, Peiquan Li 
-* Prototype Developer & UI Designer (A/B mode): Shahzaib Ali, Huanmin Fu
+* Prototype Developer & UI Designer (A/B mode): Ali Shahzaib Ali, Huanmin Fu
 * Database Developer & Web Designer: Wanning Tian, Peiquan Li
+
+# REFERENCES
